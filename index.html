@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Moving Co. | Get your moving quote in 3 steps</title>
+  <meta name="description" content="Local, long-distance, packing and storage. Build your moving quote in 3 quick steps.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#quote">Skip to quote builder</a>
+
+  <div class="announce">Booking this week · Free estimate in 3 steps · No pressure, no hidden fees</div>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Moving Co. home">
+      <span class="brand-mark" aria-hidden="true">M</span> Moving Co.
+    </a>
+    <nav aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#how">How it works</a>
+      <a href="#faq">Questions</a>
+      <a href="#quote" class="nav-cta">Get a quote</a>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-text">
+        <p class="hero-badge-pill">Trusted local &amp; long-distance movers</p>
+        <p class="eyebrow">Local · Long-distance · Storage</p>
+        <h1>Moving you can <span class="hl">count on.</span></h1>
+        <p class="lead">Tell us what you need. Watch your estimate change as you choose. Send it when it looks right.</p>
+        <form class="hero-quote" id="hero-quote" aria-label="Quick estimate">
+          <label class="sr-only" for="hq-service">Type of move</label>
+          <select id="hq-service" name="hq-service">
+            <option value="local">Local move</option>
+            <option value="long">Long-distance</option>
+            <option value="packing">Packing only</option>
+            <option value="storage">Storage</option>
+            <option value="office">Office move</option>
+          </select>
+          <label class="sr-only" for="hq-date">Preferred date</label>
+          <input type="date" id="hq-date" name="hq-date">
+          <button type="submit" class="btn btn-primary">Get my estimate <span aria-hidden="true">→</span></button>
+        </form>
+        <div class="hero-call">
+          <a class="btn btn-primary" href="#quote">Get a quote <span aria-hidden="true">→</span></a>
+          <p class="hero-call-text"><span>Call us any time</span><strong>[phone number]</strong></p>
+        </div>
+        <a class="hero-link" href="#services">See our trucks <span aria-hidden="true">→</span></a>
+      </div>
+      <figure class="hero-visual">
+        <img class="truck" src="assets/semi-truck-cutout-v6.png" alt="White semi-trailer truck with a closed cargo box, three-quarter view" width="909" height="510">
+      </figure>
+    </section>
+
+    <!-- REASSURANCE STRIP -->
+    <div class="strip" aria-label="Our promises">
+      <div class="strip-item"><i data-lucide="shield-check" aria-hidden="true"></i><div><strong>Insured moves</strong><span>Coverage options on every quote</span></div></div>
+      <div class="strip-item"><i data-lucide="clock" aria-hidden="true"></i><div><strong>Firm time windows</strong><span>Choose morning, afternoon, or all day</span></div></div>
+      <div class="strip-item"><i data-lucide="receipt" aria-hidden="true"></i><div><strong>Clear estimates</strong><span>Your summary updates as you choose</span></div></div>
+      <div class="strip-item"><i data-lucide="users" aria-hidden="true"></i><div><strong>Trained crews</strong><span>2 to 4 movers for your home</span></div></div>
+    </div>
+
+    <!-- TRUCK SERVICES -->
+    <section id="services" class="solutions" aria-labelledby="services-title">
+      <div class="solutions-head">
+        <h2 id="services-title">Every move,<br>one truck.</h2>
+        <p>Pick the truck that fits your home. Our crews load, drive, and unload it for you.</p>
+        <a class="btn btn-primary" href="#quote">Choose my truck <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="sol-cards">
+        <article class="sol-card">
+          <span class="sol-icon"><i data-lucide="truck" aria-hidden="true"></i></span>
+          <h3>Local moves</h3>
+          <p>Across town, with the truck matched to your home.</p>
+          <a href="#quote" aria-label="Get a local move quote">Get a quote <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="sol-card">
+          <span class="sol-icon"><i data-lucide="route" aria-hidden="true"></i></span>
+          <h3>Long-distance</h3>
+          <p>Regional and interstate moves with a 20 to 26 ft truck.</p>
+          <a href="#quote" aria-label="Get a long-distance quote">Get a quote <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="sol-card">
+          <span class="sol-icon"><i data-lucide="package" aria-hidden="true"></i></span>
+          <h3>Packing</h3>
+          <p>We wrap, box, and unbox, so you don't have to.</p>
+          <a href="#quote" aria-label="Get a packing quote">Get a quote <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="sol-card">
+          <span class="sol-icon"><i data-lucide="warehouse" aria-hidden="true"></i></span>
+          <h3>Storage</h3>
+          <p>Short or long term, in clean and secure space.</p>
+          <a href="#quote" aria-label="Get a storage quote">Get a quote <span aria-hidden="true">→</span></a>
+        </article>
+      </div>
+    </section>
+
+    <!-- PROMISE -->
+    <section class="promise" aria-labelledby="promise-title">
+      <div class="promise-text">
+        <h2 id="promise-title">A move you can<br>plan around.</h2>
+        <p>Every quote is confirmed by a short call. You know the crew, the truck, and the time before moving day.</p>
+      </div>
+      <blockquote class="promise-card">
+        <p>Tell us the move, add the extras, and send it. We call back to confirm the details.</p>
+        <footer>Moving Co. · Our booking process</footer>
+      </blockquote>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section id="how" class="how" aria-labelledby="how-title">
+      <div class="section-head light">
+        <p class="eyebrow">How it works</p>
+        <h2 id="how-title">Three steps. No phone tag.</h2>
+      </div>
+      <ol class="how-steps">
+        <li><span class="big-num">1</span><h3>Tell us the move</h3><p>Pick the service, home size, truck and date.</p></li>
+        <li><span class="big-num">2</span><h3>Add extras</h3><p>Packing, stairs, piano. Your price updates as you go.</p></li>
+        <li><span class="big-num">3</span><h3>Send your request</h3><p>We call to confirm the crew and final price.</p></li>
+      </ol>
+    </section>
+
+    <!-- WHY US -->
+    <section class="why" aria-labelledby="why-title">
+      <div class="why-head">
+        <h2 id="why-title">Why move<br>with us?</h2>
+        <p>Everything a move needs, from the first quote to the last box.</p>
+      </div>
+      <div class="why-grid">
+        <div class="why-item"><i data-lucide="headset" aria-hidden="true"></i><h3>A real person</h3><p>One coordinator follows your move from quote to delivery.</p></div>
+        <div class="why-item"><i data-lucide="map-pin" aria-hidden="true"></i><h3>Know where you stand</h3><p>We confirm each step by phone, so you're never guessing.</p></div>
+        <div class="why-item"><i data-lucide="receipt" aria-hidden="true"></i><h3>Fair, clear pricing</h3><p>The estimate shows every option before you commit.</p></div>
+        <div class="why-item"><i data-lucide="shield-check" aria-hidden="true"></i><h3>Covered and careful</h3><p>Choose basic, standard, or full-value insurance.</p></div>
+      </div>
+    </section>
+
+    <!-- QUOTE BUILDER -->
+    <section id="quote" class="quote" aria-labelledby="quote-title">
+      <div class="section-head">
+        <p class="eyebrow">Your quote</p>
+        <h2 id="quote-title">Build it <span class="hl-dark">your way.</span></h2>
+        <p class="hint">Change anything at any time. The summary always stays in view.</p>
+      </div>
+
+      <div class="quote-layout">
+        <form id="quote-form" class="quote-form" novalidate>
+
+          <ol class="steps" aria-label="Progress">
+            <li class="step is-active" data-step="1"><span>1</span> Your move</li>
+            <li class="step" data-step="2"><span>2</span> Extras</li>
+            <li class="step" data-step="3"><span>3</span> Contact</li>
+          </ol>
+
+          <!-- STEP 1 -->
+          <fieldset class="panel is-active" data-panel="1">
+            <legend>What kind of move?</legend>
+            <div class="chip-group" role="radiogroup" aria-label="Service type">
+              <label class="chip"><input type="radio" name="service" value="local" checked><span>Local move</span></label>
+              <label class="chip"><input type="radio" name="service" value="long"><span>Long-distance</span></label>
+              <label class="chip"><input type="radio" name="service" value="packing"><span>Packing only</span></label>
+              <label class="chip"><input type="radio" name="service" value="unpacking"><span>Unpacking only</span></label>
+              <label class="chip"><input type="radio" name="service" value="storage"><span>Storage</span></label>
+              <label class="chip"><input type="radio" name="service" value="single"><span>Single item</span></label>
+              <label class="chip"><input type="radio" name="service" value="office"><span>Office move</span></label>
+            </div>
+
+            <label class="field">
+              <span>Home size</span>
+              <select name="home" id="home">
+                <option value="studio">Studio</option>
+                <option value="1br" selected>1 bedroom</option>
+                <option value="2br">2 bedroom</option>
+                <option value="3br">3 bedroom</option>
+                <option value="4br">4+ bedroom</option>
+                <option value="custom">Custom list</option>
+              </select>
+            </label>
+
+            <div class="field">
+              <span id="truck-label">Truck size</span>
+              <div class="truck-options" role="radiogroup" aria-labelledby="truck-label">
+                <label class="truck-opt"><input type="radio" name="truck" value="10"><strong>10 ft</strong><small>Small apartment</small></label>
+                <label class="truck-opt"><input type="radio" name="truck" value="15" checked><strong>15 ft</strong><small>1–2 bedroom</small></label>
+                <label class="truck-opt"><input type="radio" name="truck" value="20"><strong>20 ft</strong><small>2–3 bedroom</small></label>
+                <label class="truck-opt"><input type="radio" name="truck" value="26"><strong>26 ft</strong><small>3+ bedroom / office</small></label>
+              </div>
+            </div>
+
+            <label class="field">
+              <span>Movers</span>
+              <select name="crew" id="crew">
+                <option value="2" selected>2 movers</option>
+                <option value="3">3 movers</option>
+                <option value="4">4 movers</option>
+              </select>
+            </label>
+
+            <div class="grid-2">
+              <label class="field"><span>Preferred date</span><input type="date" name="date" id="date" required></label>
+              <label class="field"><span>Time window</span>
+                <select name="window">
+                  <option value="morning">Morning</option>
+                  <option value="afternoon">Afternoon</option>
+                  <option value="allday" selected>All day</option>
+                </select>
+              </label>
+            </div>
+            <label class="check"><input type="checkbox" name="flexible"> <span>My date is flexible</span></label>
+
+            <div class="nav-row">
+              <span></span>
+              <button type="button" class="btn btn-primary" data-next>Next: extras →</button>
+            </div>
+          </fieldset>
+
+          <!-- STEP 2 -->
+          <fieldset class="panel" data-panel="2">
+            <legend>Anything else we should know?</legend>
+            <p class="hint">Tick what you need. Each choice updates your estimate.</p>
+            <div class="check-grid">
+              <label class="check"><input type="checkbox" name="extra" value="materials"> <span>Packing materials</span></label>
+              <label class="check"><input type="checkbox" name="extra" value="fullpack"> <span>Full packing service</span></label>
+              <label class="check"><input type="checkbox" name="extra" value="disassembly"> <span>Disassembly and reassembly</span></label>
+              <label class="check"><input type="checkbox" name="extra" value="stairs"> <span>Stairs</span></label>
+              <label class="check"><input type="checkbox" name="extra" value="elevator"> <span>Elevator access</span></label>
+              <label class="check"><input type="checkbox" name="extra" value="piano"> <span>Piano or safe</span></label>
+              <label class="check"><input type="checkbox" name="extra" value="fragile"> <span>Fragile items</span></label>
+              <label class="check"><input type="checkbox" name="extra" value="sameday"> <span>Same-day service</span></label>
+              <label class="check"><input type="checkbox" name="extra" value="weekend"> <span>Weekend or holiday</span></label>
+              <label class="check"><input type="checkbox" name="extra" value="pets"> <span>Pet-friendly handling</span></label>
+            </div>
+
+            <div class="grid-2">
+              <label class="field"><span>Storage (days)</span>
+                <select name="storage-days">
+                  <option value="0" selected>None</option>
+                  <option value="7">Up to 7 days</option>
+                  <option value="30">Up to 30 days</option>
+                  <option value="90">Up to 90 days</option>
+                </select>
+              </label>
+              <label class="field"><span>Insurance</span>
+                <select name="insurance">
+                  <option value="basic" selected>Basic (included)</option>
+                  <option value="standard">Standard</option>
+                  <option value="full">Full value</option>
+                </select>
+              </label>
+            </div>
+
+            <div class="nav-row">
+              <button type="button" class="btn btn-ghost" data-back>← Back</button>
+              <button type="button" class="btn btn-primary" data-next>Next: contact →</button>
+            </div>
+          </fieldset>
+
+          <!-- STEP 3 -->
+          <fieldset class="panel" data-panel="3">
+            <legend>How do we reach you?</legend>
+            <div class="grid-2">
+              <label class="field"><span>Full name</span><input type="text" name="name" autocomplete="name" required></label>
+              <label class="field"><span>Phone</span><input type="tel" name="phone" autocomplete="tel" required placeholder="09xx xxx xxxx"></label>
+            </div>
+            <label class="field"><span>Email</span><input type="email" name="email" autocomplete="email" required></label>
+            <label class="field"><span>Pickup address</span><input type="text" name="from" autocomplete="street-address" required></label>
+            <label class="field"><span>Drop-off address</span><input type="text" name="to" autocomplete="off"></label>
+            <label class="field"><span>Notes (optional)</span><textarea name="notes" rows="3"></textarea></label>
+
+            <p id="form-error" class="error" role="alert" hidden></p>
+
+            <div class="nav-row">
+              <button type="button" class="btn btn-ghost" data-back>← Back</button>
+              <button type="submit" class="btn btn-primary">Send my request</button>
+            </div>
+          </fieldset>
+
+          <div class="done" id="done" hidden role="status" tabindex="-1">
+            <h3>Request sent</h3>
+            <p>Thanks. We will call you to confirm your date and crew.</p>
+            <button type="button" class="btn btn-ghost" id="restart">Start a new quote</button>
+          </div>
+        </form>
+
+        <aside class="summary" aria-labelledby="summary-title" aria-live="polite">
+          <p class="eyebrow light">Live summary</p>
+          <h3 id="summary-title">Your move</h3>
+          <dl>
+            <dt>Service</dt><dd id="s-service">Local move</dd>
+            <dt>Home</dt><dd id="s-home">1 bedroom</dd>
+            <dt>Truck</dt><dd id="s-truck">15 ft</dd>
+            <dt>Movers</dt><dd id="s-crew">2</dd>
+            <dt>Date</dt><dd id="s-date">Not set</dd>
+            <dt>Extras</dt><dd id="s-extras">None</dd>
+          </dl>
+          <div class="estimate">
+            <span>Estimate</span>
+            <strong id="s-total">Prices not set yet</strong>
+            <small>Final price is confirmed after a short call.</small>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- SAME-DAY BANNER -->
+    <section class="urgent" aria-labelledby="urgent-title">
+      <div class="urgent-text">
+        <h2 id="urgent-title">Need to move<br>this week?</h2>
+        <p>Tell us your date and we'll check whether a truck is free. Same-day moves are subject to availability.</p>
+        <a class="btn btn-primary" href="#quote">Ask about a same-day move <span aria-hidden="true">→</span></a>
+      </div>
+          </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="faq" aria-labelledby="faq-title">
+      <div class="section-head">
+        <p class="eyebrow">Questions</p>
+        <h2 id="faq-title">Good to know <span class="hl-dark">before you book.</span></h2>
+      </div>
+      <div class="faq-list">
+        <details open>
+          <summary>How do I get a quote?</summary>
+          <p>Use the quote builder above. Pick the service, home size, truck, and date, then add extras. Your summary updates as you go.</p>
+        </details>
+        <details>
+          <summary>Are the prices final?</summary>
+          <p>The live estimate is a starting point. We confirm the crew, truck, and final price on a short call before the move.</p>
+        </details>
+        <details>
+          <summary>What does insurance cover?</summary>
+          <p>Basic cover is included. Standard and full-value options are available in the extras step. Ask us about the details for your move.</p>
+        </details>
+        <details>
+          <summary>Can you move pianos and safes?</summary>
+          <p>Yes. Tick "Piano or safe" in the extras step so we send the right crew and equipment.</p>
+        </details>
+        <details>
+          <summary>Can I change my date?</summary>
+          <p>Yes. Tick "My date is flexible" if you have room to move, or contact us to change it.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section id="contact" class="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Ready when you are.</h2>
+      <a class="btn btn-primary btn-big" href="#quote">Start my quote <span aria-hidden="true">→</span></a>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>© Moving Co. Demo site.</p>
+    <p class="photo-credit">Truck photo: <a href="https://commons.wikimedia.org/wiki/File:2013_Hino_195_Silver_Knight_Box_Truck_in_White,_Front_Right,_07-12-2023.jpg">Elise240SX, Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p>
+    <p class="photo-credit">Road photo: <a href="https://www.freepik.com/">Freepik</a>.</p>
+  </footer>
+
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <script src="js/app.js"></script>
+  <script>if (window.lucide) lucide.createIcons();</script>
+  <script>
+    // Hero quick form: copy the choices into the full builder, then jump to it
+    document.getElementById('hero-quote').addEventListener('submit', function (e) {
+      e.preventDefault();
+      var service = document.getElementById('hq-service').value;
+      var date = document.getElementById('hq-date').value;
+      var radio = document.querySelector('input[name="service"][value="' + service + '"]');
+      if (radio) { radio.checked = true; radio.dispatchEvent(new Event('change', { bubbles: true })); }
+      if (date) {
+        var d = document.getElementById('date');
+        d.value = date;
+        d.dispatchEvent(new Event('input', { bubbles: true }));
+      }
+      document.getElementById('quote').scrollIntoView({ behavior: 'smooth' });
+    });
+  </script>
+</body>
+</html>
